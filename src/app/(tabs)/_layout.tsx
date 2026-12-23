@@ -13,6 +13,10 @@ export default function TabLayout() {
         title: "Users", tabBarIcon: ({ color }) => (
           <FontAwesome name="users" color={color} size={18} />)
       }} />
+      <Tabs.Screen name="login" options={{
+        title: "Login", tabBarIcon: ({ color }) => (
+          <FontAwesome name="sign-in" color={color} size={18} />)
+      }} />
       <Tabs.Screen name="about" options={{
         title: "About", tabBarIcon: ({ color }) => (
           <FontAwesome name="info-circle" color={color} size={18} />)
